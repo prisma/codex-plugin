@@ -122,7 +122,7 @@ This serverless driver is the specialized path for HTTP/WebSocket-based edge and
 ## Features
 
 - **Serverless**: Scales to zero.
-- **Caching**: Integrated query caching (Accelerate).
+- **Caching**: Prisma Postgres has no query cache of its own. Cache reads in your application.
 - **Real-time**: Database events (Pulse).
 
 ## Using with Prisma Client
